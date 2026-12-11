@@ -4,6 +4,8 @@ Welcome to my Github profile. This is an auto generated/updated profile with a s
 
 ## 💻 I’ve recently been working on...
 
+#### 🔐 ░░░░░ ~~redacted~~
+
 #### 🔐 ░░░░-░░░░-░░░ ~~redacted~~
 
 #### 🔐 ░░░░░░░░░-░░░ ~~redacted~~
@@ -22,11 +24,9 @@ Welcome to my Github profile. This is an auto generated/updated profile with a s
 
 #### 🔐 ░░░-░░░░░-░░░ ~~redacted~~
 
-#### 🔐 ░░░░_░░░░░░_░░░ ~~redacted~~
-
 ***
 ## 🤝 I’ve contributed to...
 
 
 ***
-Last updated on Thursday 10 December at 11:05 GMT.
+Last updated on Friday 11 December at 11:05 GMT.
