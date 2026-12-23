@@ -4,6 +4,9 @@ Welcome to my Github profile. This is an auto generated/updated profile with a s
 
 ## 💻 I’ve recently been working on...
 
+#### [ha-readiness](https://github.com/Designer023/ha-readiness)
+> 
+
 #### 🔐 ░░░░░░░░░-░░░░ ~~redacted~~
 
 #### 🔐 ░░░░░░-░░░░░░░ ~~redacted~~
@@ -22,11 +25,9 @@ Welcome to my Github profile. This is an auto generated/updated profile with a s
 
 #### 🔐 ░░░░░░░-░░-░░░ ~~redacted~~
 
-#### 🔐 ░░░░░░░░░░░-░░░ ~~redacted~~
-
 ***
 ## 🤝 I’ve contributed to...
 
 
 ***
-Last updated on Tuesday 22 December at 11:03 GMT.
+Last updated on Wednesday 23 December at 11:03 GMT.
